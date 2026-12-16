@@ -1,9 +1,1 @@
-{
-  "version": "1.1.2",
-  "date": "2026-12-16",
-  "file": "ECO-Electronica-1.1.2-win-x64.zip",
-  "size": 158664175,
-  "sha256": "2e8158caba507a1b8db399fc558d2174ee63e1abc0370d1a4bcc73080ba530ee",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.1.2/ECO-Electronica-1.1.2-win-x64.zip",
-  "notes": "Pestana Tienda y pagina Proveedores con tus cuatro proveedores (una sesion por proveedor, boton Desconectar)."
-}
+{"version":"1.1.3","date":"2026-12-16","file":"ECO-Electronica-1.1.3-win-x64.zip","size":162626974,"sha256":"17733760a35421803cc14cf7e27ab283f1c8bad0fe5ef0deeedbe358930eaf7e","url":"https://github.com/onepro182/ECO_Update/releases/download/v1.1.3/ECO-Electronica-1.1.3-win-x64.zip","notes":"Pestana Tienda, pagina Proveedores con tus cuatro proveedores y motor de voz (el modelo se instala desde la app). La version se ve en el titulo y abajo a la derecha.","codigo":{"file":"ECO-codigo-1.1.3.zip","size":3986592,"sha256":"aee49fce7815c4d315be6c7040db02a31abd793cda96b1ae3e8457e426463622","url":"https://github.com/onepro182/ECO_Update/releases/download/v1.1.3/ECO-codigo-1.1.3.zip"}}
