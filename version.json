@@ -1,14 +1,14 @@
 {
- "version": "1.3.12",
+ "version": "1.3.13",
  "date": "2026-12-21",
- "file": "ECO-Electronica-1.3.12-win-x64.zip",
- "size": 162691541,
- "sha256": "a926849d787598e508ec36e444b220175f73602806db9ebb464f8c63f04f5eb9",
- "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.12-ligera/ECO-Electronica-1.3.12-win-x64.zip",
- "notes": "Pestana Pedidos: los pedidos de la tienda online dentro de la app, con aviso de pedido nuevo. El login del panel se recuerda entre arranques. Cambio de pestana sin tirones. Ajustes y Acerca de dentro de Parametros. Logo real en la cabecera del panel.",
+ "file": "ECO-Electronica-1.3.13-win-x64.zip",
+ "size": 162691472,
+ "sha256": "0636800b8edf534cf4ca13e4e0c113427483944a1ca2ab4be9be997a9cf091d7",
+ "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.13-ligera/ECO-Electronica-1.3.13-win-x64.zip",
+ "notes": "Logo real de ECO en la cabecera del panel (sin cambiar el color ni el tamano del texto). Incluye la pestana Pedidos de la tienda, el login recordado y el cambio de pestana sin tirones.",
  "codigo": {
-  "file": "ECO-codigo-1.3.12.zip",
-  "size": 134639,
-  "sha256": "f4ba4525291373391ae45ec8abfe1191f9cf44856aeb83e25bf593eff5ac50b7"
+  "file": "ECO-codigo-1.3.13.zip",
+  "size": 134691,
+  "sha256": "d3ab44f1f994223e2db5157ed0b5e32d531aa723fe9fac145fe228e65e3dadba"
  }
 }
