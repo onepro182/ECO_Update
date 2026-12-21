@@ -1,14 +1,14 @@
 {
- "version": "1.3.14",
- "date": "2026-12-21",
- "file": "ECO-Electronica-1.3.14-win-x64.zip",
- "size": 162691034,
- "sha256": "851f06dbc106e0dcbca105eca817b7dce0345deb83ae494c88cf81f871420116",
- "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.14-ligera/ECO-Electronica-1.3.14-win-x64.zip",
- "notes": "Un solo acceso Parametres en la cabecera: dentro estan Ajustes y Acerca de y actualizaciones. El icono de informacion sale de la barra inferior.",
- "codigo": {
-  "file": "ECO-codigo-1.3.14.zip",
-  "size": 134819,
-  "sha256": "e81dfdc8fc231073d54dbe94acbb732342441c34eb5417ef5895835ff44bbd22"
- }
+  "version": "1.3.15",
+  "date": "2026-12-21",
+  "file": "ECO-Electronica-1.3.15-win-x64.zip",
+  "size": 164359893,
+  "sha256": "902a2e231b9e3ee3943bdd6b98c7ae9c47c3eaf8b3f5c7fa906bccbb1f1eb6d6",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.15-ligera/ECO-Electronica-1.3.15-win-x64.zip",
+  "notes": "Arregla la pantalla en blanco: la pestana Pedidos ya no se queda vacia esperando a la tienda (pinta al instante, aviso con Reintentar a los 9 s) y cualquier fallo de la ventana sale en un recuadro con detalle en vez de dejar el area vacia. Se mantiene Parametres con Ajustes y Acerca dentro.",
+  "codigo": {
+    "file": "ECO-codigo-1.3.15.zip",
+    "size": 136287,
+    "sha256": "35273e8da9733f471b078ffd04a36060336353dd5ab6623db8f7ca4d6c4f4869"
+  }
 }
