@@ -1,14 +1,14 @@
 {
-  "version": "1.3.18",
+  "version": "1.3.19",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.18-win-x64.zip",
-  "size": 164364454,
-  "sha256": "56a3a80a536d0c74b596915f0d5a5dc14d4c0ee855b659cdad5311fcb3365975",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.18-ligera/ECO-Electronica-1.3.18-win-x64.zip",
-  "notes": "El panel de pedidos sale de /admin: en ecomovi.es esa direccion da 404. Sesion del panel de 12 horas. El icono que usaba la app pasa a /app/.",
+  "file": "ECO-Electronica-1.3.19-win-x64.zip",
+  "size": 164364370,
+  "sha256": "957b8056af28076af8d1b9616d5eff8a78606ab3bbaa02f467c8c5a2bba90aca",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.19-ligera/ECO-Electronica-1.3.19-win-x64.zip",
+  "notes": "Parametres: generar contrasena nueva del panel de pedidos (se ve una vez, se copia, se guarda cifrada en el equipo y cierra las demas sesiones).",
   "codigo": {
-    "file": "ECO-codigo-1.3.18.zip",
-    "size": 138768,
-    "sha256": "265cd6a7d40a7bd0ab285741f40dcdfda5a2e6b88c427f0b35ae819d4b121a64"
+    "file": "ECO-codigo-1.3.19.zip",
+    "size": 139661,
+    "sha256": "5c3ba7792cbb1747ccc70ca35ad8ba8b632ec3b2180a1b30a04ca0454e83e2cd"
   }
 }
