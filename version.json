@@ -1,14 +1,14 @@
 {
-  "version": "1.3.22",
+  "version": "1.3.23",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.22-win-x64.zip",
-  "size": 164368744,
-  "sha256": "3e5564c2d8bb6a30ac65289e3f4261f787fc6ef085e6af140a1834b556b323d6",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.22-ligera/ECO-Electronica-1.3.22-win-x64.zip",
-  "notes": "Si una web no carga (Panel o Tienda) se ve el motivo y un boton Reintentar en vez de un hueco blanco; si el servidor rechaza la contrasena guardada, la app la olvida y lo dice. Tabla de proveedores con anchos reales y desplazamiento.",
+  "file": "ECO-Electronica-1.3.23-win-x64.zip",
+  "size": 164369529,
+  "sha256": "8f00e60d6e14ebcb2a3375c0597f3e4de6c303b90096411988e7ec744dbaaca5",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.23-ligera/ECO-Electronica-1.3.23-win-x64.zip",
+  "notes": "Diagnostico de las vistas en Parametres (direccion pedida y respuesta de red, con boton Copiar y archivo diagnostico.log), aviso claro si una vista no carga o carga vacia, y fuera el bloque viejo de Acerca.",
   "codigo": {
-    "file": "ECO-codigo-1.3.22.zip",
-    "size": 143883,
-    "sha256": "f60222e51df7f1d15fb9462e3364a88e5f486f9b544fd208cbbeea97c0cb946b"
+    "file": "ECO-codigo-1.3.23.zip",
+    "size": 145743,
+    "sha256": "6f97e80eabd49a5b772a7ce41566a7617a38c312f9a14c25717fb0fc266afd3e"
   }
 }
