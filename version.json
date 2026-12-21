@@ -1,14 +1,14 @@
 {
-  "version": "1.3.20",
+  "version": "1.3.21",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.20-win-x64.zip",
-  "size": 164368308,
-  "sha256": "5c5bf9af6f84bed3d39d28a5e25021bbfc0ac99cce177064b5e77e58a862f6ff",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.20-ligera/ECO-Electronica-1.3.20-win-x64.zip",
-  "notes": "Parametres redisenado en tarjetas, tabla de proveedores con campos y alta masiva, y generador de contrasena con el campo de la contrasena actual al lado (sin pasar por Pedidos). Cabecera sin recortes.",
+  "file": "ECO-Electronica-1.3.21-win-x64.zip",
+  "size": 164368548,
+  "sha256": "4a6d892f778f7711be2ca9cbc2b0fc5a7bd0e79dcec4ef96eff0347705a0c0a0",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.21-ligera/ECO-Electronica-1.3.21-win-x64.zip",
+  "notes": "Tabla de proveedores con anchos reales y desplazamiento horizontal: nada cortado a media palabra, con Proveedor y Acciones fijos. Si el servidor rechaza la contrasena guardada, la app la olvida.",
   "codigo": {
-    "file": "ECO-codigo-1.3.20.zip",
-    "size": 143013,
-    "sha256": "43e98fd53fe0cc37cb7ef3d5660508890f081d0cb97f78ce152a1698871c55fa"
+    "file": "ECO-codigo-1.3.21.zip",
+    "size": 143255,
+    "sha256": "de5b9ad9b1570700147ecf0aa737fc3950d1a35003b624b39af6c89e65e6e042"
   }
 }
