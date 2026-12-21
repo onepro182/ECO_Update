@@ -1,14 +1,14 @@
 {
-  "version": "1.3.28",
+  "version": "1.3.29",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.28-win-x64.zip",
-  "size": 163072800,
-  "sha256": "dfdaa7c2e46546aa77fb00f5ac9642b0268f29b0774849a814ae031655dddc54",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.28-ligera/ECO-Electronica-1.3.28-win-x64.zip",
-  "notes": "Parametres abre desde cualquier pestana; actualizacion en carpetas que no dejan escribir; avisos de error que no tumban la vista.",
+  "file": "ECO-Electronica-1.3.29-win-x64.zip",
+  "size": 163074518,
+  "sha256": "4fb1722b3a13c446c0e182e08ff757211f76dc47507739f11d9067f4d417d244",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.29-ligera/ECO-Electronica-1.3.29-win-x64.zip",
+  "notes": "La version nueva se instala en su carpeta y solo se retira la anterior cuando la nueva ha pintado. Si falla, la app sigue en la que funcionaba.",
   "codigo": {
-    "file": "ECO-codigo-1.3.28.zip",
-    "size": 4102224,
-    "sha256": "edff333a7ab5998a15e607c0ae7c69245c4cd026abdc827c4b63a97e1c1aeebc"
+    "file": "ECO-codigo-1.3.29.zip",
+    "size": 4103535,
+    "sha256": "1bab8035dbaab2c78409724da7e7d6b6a99a391ece5c0fd3f4274a0d664e422b"
   }
 }
