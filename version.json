@@ -1,14 +1,14 @@
 {
-  "version": "1.3.23",
+  "version": "1.3.19",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.23-win-x64.zip",
-  "size": 164369529,
-  "sha256": "8f00e60d6e14ebcb2a3375c0597f3e4de6c303b90096411988e7ec744dbaaca5",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.23-ligera/ECO-Electronica-1.3.23-win-x64.zip",
-  "notes": "Diagnostico de las vistas en Parametres (direccion pedida y respuesta de red, con boton Copiar y archivo diagnostico.log), aviso claro si una vista no carga o carga vacia, y fuera el bloque viejo de Acerca.",
+  "file": "ECO-Electronica-1.3.19-win-x64.zip",
+  "size": 164364370,
+  "sha256": "957b8056af28076af8d1b9616d5eff8a78606ab3bbaa02f467c8c5a2bba90aca",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.19-ligera/ECO-Electronica-1.3.19-win-x64.zip",
+  "notes": "Version estable mientras se investiga el problema de las vistas en blanco. No actualizar hasta nuevo aviso.",
   "codigo": {
-    "file": "ECO-codigo-1.3.23.zip",
-    "size": 145743,
-    "sha256": "6f97e80eabd49a5b772a7ce41566a7617a38c312f9a14c25717fb0fc266afd3e"
+    "file": "ECO-codigo-1.3.19.zip",
+    "size": 139661,
+    "sha256": "5c3ba7792cbb1747ccc70ca35ad8ba8b632ec3b2180a1b30a04ca0454e83e2cd"
   }
 }
