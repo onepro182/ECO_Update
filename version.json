@@ -1,14 +1,14 @@
 {
-  "version": "1.3.17",
+  "version": "1.3.18",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.17-win-x64.zip",
-  "size": 164364352,
-  "sha256": "97485d229a4753b7f0e570325dfbe545eaddd40684e1389a906b0161ec62690b",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.17-ligera/ECO-Electronica-1.3.17-win-x64.zip",
-  "notes": "Pedidos resuelve la tienda por DNS-over-HTTPS y usa ecomovi-shop.pages.dev si el dominio propio rechaza la conexion. La pestana Tienda carga ecomovi.es sin cache y hay boton de recargar sin cache.",
+  "file": "ECO-Electronica-1.3.18-win-x64.zip",
+  "size": 164364454,
+  "sha256": "56a3a80a536d0c74b596915f0d5a5dc14d4c0ee855b659cdad5311fcb3365975",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.18-ligera/ECO-Electronica-1.3.18-win-x64.zip",
+  "notes": "El panel de pedidos sale de /admin: en ecomovi.es esa direccion da 404. Sesion del panel de 12 horas. El icono que usaba la app pasa a /app/.",
   "codigo": {
-    "file": "ECO-codigo-1.3.17.zip",
-    "size": 138751,
-    "sha256": "012933fca54452cdd9342557df3f0d4a39ad50371502699f326897684cc88446"
+    "file": "ECO-codigo-1.3.18.zip",
+    "size": 138768,
+    "sha256": "265cd6a7d40a7bd0ab285741f40dcdfda5a2e6b88c427f0b35ae819d4b121a64"
   }
 }
