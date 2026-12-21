@@ -1,14 +1,14 @@
 {
-  "version": "1.3.27",
+  "version": "1.3.28",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.27-win-x64.zip",
-  "size": 163070161,
-  "sha256": "4db9f70880c48d98f2f0ec3433e52d83a4e839b411806595c7e12c645851e4a8",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.27-ligera/ECO-Electronica-1.3.27-win-x64.zip",
-  "notes": "Direcciones fijas para ecomovi.es y el panel: la app ya no depende del DNS de la red para esas dos.",
+  "file": "ECO-Electronica-1.3.28-win-x64.zip",
+  "size": 163072800,
+  "sha256": "dfdaa7c2e46546aa77fb00f5ac9642b0268f29b0774849a814ae031655dddc54",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.28-ligera/ECO-Electronica-1.3.28-win-x64.zip",
+  "notes": "Parametres abre desde cualquier pestana; actualizacion en carpetas que no dejan escribir; avisos de error que no tumban la vista.",
   "codigo": {
-    "file": "ECO-codigo-1.3.27.zip",
-    "size": 4098401,
-    "sha256": "49000370e4508171db5dbab05ff1d0c57656c1b41d181e8c227bbf7e071a89cf"
+    "file": "ECO-codigo-1.3.28.zip",
+    "size": 4102224,
+    "sha256": "edff333a7ab5998a15e607c0ae7c69245c4cd026abdc827c4b63a97e1c1aeebc"
   }
 }
