@@ -1,1 +1,14 @@
-{"version": "1.2.3", "date": "2026-12-16", "file": "ECO-Electronica-1.2.3-win-x64.zip", "size": 162701163, "sha256": "136e568b5e98d17447d4aa521e74d3884517be46ea09c1953a40b101ff1c5a17", "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.2.3/ECO-Electronica-1.2.3-win-x64.zip", "notes": "Arranque mas ligero: el control de actualizaciones tiene plazo (5 s por peticion) y se guarda 6 horas, y la vigilancia de pedidos no acumula peticiones si la red va lenta.", "codigo": {"file": "ECO-codigo-1.2.3.zip", "size": 4054004, "sha256": "7743dbdf8a0e457cfbe0f1b8899e83496291d06ee7002f760a11fffa899d5ec5", "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.2.3/ECO-codigo-1.2.3.zip"}}
+{
+ "version": "1.3.12",
+ "date": "2026-12-21",
+ "file": "ECO-Electronica-1.3.12-win-x64.zip",
+ "size": 162691541,
+ "sha256": "a926849d787598e508ec36e444b220175f73602806db9ebb464f8c63f04f5eb9",
+ "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.12-ligera/ECO-Electronica-1.3.12-win-x64.zip",
+ "notes": "Pestana Pedidos: los pedidos de la tienda online dentro de la app, con aviso de pedido nuevo. El login del panel se recuerda entre arranques. Cambio de pestana sin tirones. Ajustes y Acerca de dentro de Parametros. Logo real en la cabecera del panel.",
+ "codigo": {
+  "file": "ECO-codigo-1.3.12.zip",
+  "size": 134639,
+  "sha256": "f4ba4525291373391ae45ec8abfe1191f9cf44856aeb83e25bf593eff5ac50b7"
+ }
+}
