@@ -1,14 +1,14 @@
 {
-  "version": "1.3.19",
+  "version": "1.3.24",
   "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.19-win-x64.zip",
-  "size": 164364370,
-  "sha256": "957b8056af28076af8d1b9616d5eff8a78606ab3bbaa02f467c8c5a2bba90aca",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.19-ligera/ECO-Electronica-1.3.19-win-x64.zip",
-  "notes": "Version estable mientras se investiga el problema de las vistas en blanco. No actualizar hasta nuevo aviso.",
+  "file": "ECO-Electronica-1.3.24-win-x64.zip",
+  "size": 163065554,
+  "sha256": "ad0a4c08ef77fd8f0f5423e93d86b9cc566bcabd23d3005208380873dc35aac9",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.24-ligera/ECO-Electronica-1.3.24-win-x64.zip",
+  "notes": "Arregla las webs en blanco: modo de compatibilidad grafica automatico y manual, Panel y Tienda dentro de la ventana, y boton Comprobar en Parametres > Pantalla.",
   "codigo": {
-    "file": "ECO-codigo-1.3.19.zip",
-    "size": 139661,
-    "sha256": "5c3ba7792cbb1747ccc70ca35ad8ba8b632ec3b2180a1b30a04ca0454e83e2cd"
+    "file": "ECO-codigo-1.3.24.zip",
+    "size": 4094032,
+    "sha256": "b867b37453ee136f5c0cbafb08b287d9c7cb53abf14475e21bcbd3b7c140cd45"
   }
 }
