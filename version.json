@@ -1,14 +1,14 @@
 {
-  "version": "1.3.29",
-  "date": "2026-12-21",
-  "file": "ECO-Electronica-1.3.29-win-x64.zip",
-  "size": 163074518,
-  "sha256": "4fb1722b3a13c446c0e182e08ff757211f76dc47507739f11d9067f4d417d244",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.29-ligera/ECO-Electronica-1.3.29-win-x64.zip",
-  "notes": "La version nueva se instala en su carpeta y solo se retira la anterior cuando la nueva ha pintado. Si falla, la app sigue en la que funcionaba.",
+  "version": "1.3.30",
+  "date": "2026-12-22",
+  "file": "ECO-Electronica-1.3.30-win-x64.zip",
+  "size": 163071607,
+  "sha256": "8f2ce6ee4f757ae7983469d6e08c301fceafab4594908ec22bd580aba548882d",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.30-ligera/ECO-Electronica-1.3.30-win-x64.zip",
+  "notes": "Se quita Sky por completo: pestana, pagina, voz y escucha permanente.",
   "codigo": {
-    "file": "ECO-codigo-1.3.29.zip",
-    "size": 4103535,
-    "sha256": "1bab8035dbaab2c78409724da7e7d6b6a99a391ece5c0fd3f4274a0d664e422b"
+    "file": "ECO-codigo-1.3.30.zip",
+    "size": 4100676,
+    "sha256": "70253af73f588ea7afd530c4485b44158aa10035b27b3474cbb2e385ecbe3506"
   }
 }
