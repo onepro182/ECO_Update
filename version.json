@@ -1,14 +1,14 @@
 {
-  "version": "1.3.31",
+  "version": "1.3.32",
   "date": "2026-12-22",
-  "file": "ECO-Electronica-1.3.31-win-x64.zip",
-  "size": 163071923,
-  "sha256": "5e9fb3ebf2ac10f0cd4731c1a89a867c4a1e27f6eeff71b4f2acb6cdb3676ed5",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.31-ligera/ECO-Electronica-1.3.31-win-x64.zip",
-  "notes": "La actualizacion se instala en la carpeta del usuario y ya no depende de que la carpeta de la aplicacion deje escribir.",
+  "file": "ECO-Electronica-1.3.32-win-x64.zip",
+  "size": 162341722,
+  "sha256": "c75fd41645ae8fac7db1e8d7a78c4782d0eb458940a7c2a893719e9f7d51256f",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.32-ligera/ECO-Electronica-1.3.32-win-x64.zip",
+  "notes": "El titulo de la ventana y los avisos de version salen con un solo formato, sin espacios de mas. La pantalla Acerca de vuelve a abrirse centrada y ya no ocupa media ventana.",
   "codigo": {
-    "file": "ECO-codigo-1.3.31.zip",
-    "size": 4100750,
-    "sha256": "2a59fc6f1c3eb5b9394ca70470a4b642d25accd7fcf523acdefc41b74ad1f233"
+    "file": "ECO-codigo-1.3.32.zip",
+    "size": 4440746,
+    "sha256": "149942ab0c0b4706294b28e45b5a64cd9ad9b82f26616a8b3ab501e4371d3658"
   }
 }
