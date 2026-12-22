@@ -1,14 +1,1 @@
-{
-  "version": "1.3.32",
-  "date": "2026-12-22",
-  "file": "ECO-Electronica-1.3.32-win-x64.zip",
-  "size": 162341722,
-  "sha256": "c75fd41645ae8fac7db1e8d7a78c4782d0eb458940a7c2a893719e9f7d51256f",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.32-ligera/ECO-Electronica-1.3.32-win-x64.zip",
-  "notes": "El titulo de la ventana y los avisos de version salen con un solo formato, sin espacios de mas. La pantalla Acerca de vuelve a abrirse centrada y ya no ocupa media ventana.",
-  "codigo": {
-    "file": "ECO-codigo-1.3.32.zip",
-    "size": 4440746,
-    "sha256": "149942ab0c0b4706294b28e45b5a64cd9ad9b82f26616a8b3ab501e4371d3658"
-  }
-}
+{"version":"1.3.33","date":"2026-12-22","file":"ECO-Electronica-1.3.33-win-x64.zip","size":139620572,"sha256":"8a04c3e0f63423202f04661cc8e3f9b352ce65e5e063e355de00f8bab507dbe3","url":"https://github.com/onepro182/ECO_Update/releases/download/v1.3.33-ligera/ECO-Electronica-1.3.33-win-x64.zip","notes":"Todo en español (Búsqueda, Ajustes, Nour), logo sin coma, Pedidos con la cuenta del panel, pantalla de bloqueo con código y cara.","codigo":{"file":"ECO-codigo-1.3.33.zip","size":4510935,"sha256":"b1b26d3d206519d0dddb324db68a2f6564caefc11ab351d8e0d28bc6a4d3edb2"}}
