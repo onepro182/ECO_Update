@@ -2,7 +2,7 @@
   "version": "1.3.59",
   "date": "2026-12-23",
   "file": "ECO-Electronica-1.3.59-win-x64.zip",
-  "size": 139649969,
+  "size": 139654028,
   "sha256": "5682693dc84807992012c10d375f313c02e9d2fba2e2350066dd565353946084",
   "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.59-ligera/ECO-Electronica-1.3.59-win-x64.zip",
   "notes": "Compra a proveedores desde un pedido (borrador): agrupada por proveedor con cantidad y precio de compra, texto para copiar o compartir, y los articulos sin proveedor o sin coste dichos aparte.",
