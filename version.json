@@ -9,6 +9,7 @@
   "codigo": {
     "file": "ECO-codigo-1.3.60.zip",
     "size": 4151063,
-    "sha256": "9590e2b389ff28b7725fd4a325f0cb620a055ac1cafdf7914f37bd90c99a5e5c"
+    "sha256": "9590e2b389ff28b7725fd4a325f0cb620a055ac1cafdf7914f37bd90c99a5e5c",
+    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.60-ligera/ECO-codigo-1.3.60.zip"
   }
 }
