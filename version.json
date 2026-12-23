@@ -1,14 +1,14 @@
 {
-  "version": "1.3.56",
+  "version": "1.3.57",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.56-win-x64.zip",
-  "size": 139649851,
-  "sha256": "4e60f798b534ce0585bb5e6db3e38f7e9d05c523b09e60d31e2f448505bb8d87",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.56-ligera/ECO-Electronica-1.3.56-win-x64.zip",
-  "notes": "Nour: el aviso ya dice el motivo y el codigo HTTP (401 o 200), la lectura ya no se rinde a los 5 s y prueba vista, sesion y https antes de rendirse.",
+  "file": "ECO-Electronica-1.3.57-win-x64.zip",
+  "size": 139649738,
+  "sha256": "8e81604b6f7a90d4fec254dc43a6bd6553b0b8269cfc273bdb6699c60694ed61",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.57-ligera/ECO-Electronica-1.3.57-win-x64.zip",
+  "notes": "Nour ya no deja nada encima del panel: sin ficha, sin boton flotante y sin tira. Se abre como una vista y al cerrarla vuelve la pestana donde estabas.",
   "codigo": {
-    "file": "ECO-codigo-1.3.56.zip",
-    "size": 4123245,
-    "sha256": "a0554e00f940300b478c6a1d56860092322fa7dab285289feefc14cc7653ef76"
+    "file": "ECO-codigo-1.3.57.zip",
+    "size": 4123134,
+    "sha256": "139fcde1b206f2225aafcc2da734bf2f1d80f8afc167aaaf5c284270f028a1c1"
   }
 }
