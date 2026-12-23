@@ -1,14 +1,14 @@
 {
-  "version": "1.3.58",
+  "version": "1.3.59",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.58-win-x64.zip",
+  "file": "ECO-Electronica-1.3.59-win-x64.zip",
   "size": 139649969,
-  "sha256": "36c2f0f9cd8f9afcd7a58bf44a1255169438fac681f90a4a76d95e2a3ff79f98",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.58-ligera/ECO-Electronica-1.3.58-win-x64.zip",
-  "notes": "Pedidos: la app lee los pedidos de la tienda (donde se guardan de verdad) con la contrasena de pedidos del movil. Un pedido ya no depende de que el panel este abierto.",
+  "sha256": "5682693dc84807992012c10d375f313c02e9d2fba2e2350066dd565353946084",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.59-ligera/ECO-Electronica-1.3.59-win-x64.zip",
+  "notes": "Compra a proveedores desde un pedido (borrador): agrupada por proveedor con cantidad y precio de compra, texto para copiar o compartir, y los articulos sin proveedor o sin coste dichos aparte.",
   "codigo": {
-    "file": "ECO-codigo-1.3.58.zip",
-    "size": 4123363,
-    "sha256": "ecdd3031dddb0a40aa0ee12f9d229ab8d7b99d2cde166f7d3250a2d9fed5f660"
+    "file": "ECO-codigo-1.3.59.zip",
+    "size": 4152708,
+    "sha256": "00472c9c96b729c9595350dabec94d45685000bbd9adf3bddbbd82850a1fe447"
   }
 }
