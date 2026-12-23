@@ -1,15 +1,15 @@
 {
-  "version": "1.3.63",
+  "version": "1.3.64",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.63-win-x64.zip",
-  "size": 139657623,
-  "sha256": "63052e25a1d953515091b8ca99fb59db778caaa403b3319c1068cbc328fca175",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.63-ligera/ECO-Electronica-1.3.63-win-x64.zip",
-  "notes": "Se quita la pestana Productos: el catalogo se mira en el panel.",
+  "file": "ECO-Electronica-1.3.64-win-x64.zip",
+  "size": 139716266,
+  "sha256": "de3a895ccbf02e747a92046ec99fedb3e04d45214c959a79209678a330f486c5",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.64-ligera/ECO-Electronica-1.3.64-win-x64.zip",
+  "notes": "Avisos de pedidos: notificacion y sonido propio al entrar un pedido, interruptor en Ajustes y contador en la pestana.",
   "codigo": {
-    "file": "ECO-codigo-1.3.63.zip",
-    "size": 4150596,
-    "sha256": "6ee0e7ed0ca5bf75f84dac00d3698de47acd94fbd6b734bb794641a81165145d",
-    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.63-ligera/ECO-codigo-1.3.63.zip"
+    "file": "ECO-codigo-1.3.64.zip",
+    "size": 4209159,
+    "sha256": "9f0d8d77347280a4aa891c46d3d240cb33ec2e3dabe4ec9df5fd4d7dcf3ddc75",
+    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.64-ligera/ECO-codigo-1.3.64.zip"
   }
 }
