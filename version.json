@@ -1,14 +1,14 @@
 {
-  "version": "1.3.57",
+  "version": "1.3.58",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.57-win-x64.zip",
-  "size": 139649738,
-  "sha256": "8e81604b6f7a90d4fec254dc43a6bd6553b0b8269cfc273bdb6699c60694ed61",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.57-ligera/ECO-Electronica-1.3.57-win-x64.zip",
-  "notes": "Nour ya no deja nada encima del panel: sin ficha, sin boton flotante y sin tira. Se abre como una vista y al cerrarla vuelve la pestana donde estabas.",
+  "file": "ECO-Electronica-1.3.58-win-x64.zip",
+  "size": 139649969,
+  "sha256": "36c2f0f9cd8f9afcd7a58bf44a1255169438fac681f90a4a76d95e2a3ff79f98",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.58-ligera/ECO-Electronica-1.3.58-win-x64.zip",
+  "notes": "Pedidos: la app lee los pedidos de la tienda (donde se guardan de verdad) con la contrasena de pedidos del movil. Un pedido ya no depende de que el panel este abierto.",
   "codigo": {
-    "file": "ECO-codigo-1.3.57.zip",
-    "size": 4123134,
-    "sha256": "139fcde1b206f2225aafcc2da734bf2f1d80f8afc167aaaf5c284270f028a1c1"
+    "file": "ECO-codigo-1.3.58.zip",
+    "size": 4123363,
+    "sha256": "ecdd3031dddb0a40aa0ee12f9d229ab8d7b99d2cde166f7d3250a2d9fed5f660"
   }
 }
