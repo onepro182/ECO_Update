@@ -1,15 +1,15 @@
 {
-  "version": "1.3.62",
+  "version": "1.3.63",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.62-win-x64.zip",
-  "size": 139657662,
-  "sha256": "23ff3cf4e7c053455a54e8e7a1a3fab8a5b439fdd5bc1e504be840301a0c71e3",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.62-ligera/ECO-Electronica-1.3.62-win-x64.zip",
-  "notes": "Productos: la linea entera en rojo cuando el stock es 0, y filtro Todos / A cero.",
+  "file": "ECO-Electronica-1.3.63-win-x64.zip",
+  "size": 139657623,
+  "sha256": "63052e25a1d953515091b8ca99fb59db778caaa403b3319c1068cbc328fca175",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.63-ligera/ECO-Electronica-1.3.63-win-x64.zip",
+  "notes": "Se quita la pestana Productos: el catalogo se mira en el panel.",
   "codigo": {
-    "file": "ECO-codigo-1.3.62.zip",
-    "size": 4150633,
-    "sha256": "134daea57389518aa7d77454e9e7467fb910b06f3db9551ef808e9b849b75144",
-    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.62-ligera/ECO-codigo-1.3.62.zip"
+    "file": "ECO-codigo-1.3.63.zip",
+    "size": 4150596,
+    "sha256": "6ee0e7ed0ca5bf75f84dac00d3698de47acd94fbd6b734bb794641a81165145d",
+    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.63-ligera/ECO-codigo-1.3.63.zip"
   }
 }
