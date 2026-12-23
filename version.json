@@ -1,15 +1,15 @@
 {
-  "version": "1.3.61",
+  "version": "1.3.62",
   "date": "2026-12-23",
-  "file": "ECO-Electronica-1.3.61-win-x64.zip",
-  "size": 139657242,
-  "sha256": "4e14cd8a45d4d920bf2fc6288a5e49e284e0e072a8858eb2cc8526ede15e7b63",
-  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.61-ligera/ECO-Electronica-1.3.61-win-x64.zip",
-  "notes": "Ajustes: cambiar la contrasena de pedidos desde la app, y la tarjeta Pantalla en lenguaje normal.",
+  "file": "ECO-Electronica-1.3.62-win-x64.zip",
+  "size": 139657662,
+  "sha256": "23ff3cf4e7c053455a54e8e7a1a3fab8a5b439fdd5bc1e504be840301a0c71e3",
+  "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.62-ligera/ECO-Electronica-1.3.62-win-x64.zip",
+  "notes": "Productos: la linea entera en rojo cuando el stock es 0, y filtro Todos / A cero.",
   "codigo": {
-    "file": "ECO-codigo-1.3.61.zip",
-    "size": 4150203,
-    "sha256": "5e17ae6b7cf0b344aa4dfd7b3d8101973f222eae6cc2108728483e39e270511d",
-    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.61-ligera/ECO-codigo-1.3.61.zip"
+    "file": "ECO-codigo-1.3.62.zip",
+    "size": 4150633,
+    "sha256": "134daea57389518aa7d77454e9e7467fb910b06f3db9551ef808e9b849b75144",
+    "url": "https://github.com/onepro182/ECO_Update/releases/download/v1.3.62-ligera/ECO-codigo-1.3.62.zip"
   }
 }
